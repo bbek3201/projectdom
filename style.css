@@ -1,0 +1,166 @@
+body {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  background-image: url(source_12.jpg);
+}
+.phone {
+  height: 900px;
+  width: 450px;
+  background: url(photo-1731607352247-663df98aa547.avif);
+  border: 4px solid black;
+  border-radius: 36px;
+  display: flex;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  flex-direction: column;
+  gap: 10px;
+}
+.watch {
+  font-size: large;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.camera {
+  width: 150px;
+  height: 50px;
+  background-color: rgb(53, 52, 52);
+  border: 1px solid black;
+  border-radius: 50px;
+  margin-left: 20px;
+}
+.camera:hover {
+  transform: scale(1.1);
+  filter: blur(1px);
+}
+.sec1 > img {
+  width: 30px;
+  height: 30px;
+}
+.sec1 {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  height: 10%;
+  align-items: center;
+}
+.battery {
+  display: flex;
+  gap: 10px;
+}
+.battery > p {
+  color: white;
+}
+.wheater {
+  width: 200px;
+  height: 200px;
+  background-image: url(what.png);
+  border-radius: 50px;
+}
+.photos {
+  width: 200px;
+  height: 200px;
+  background-image: url(mongol_ulaanbator_new.jpg);
+  border-radius: 50px;
+  background-position: center;
+}
+.wheater:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+.photos:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+.header {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+.sec2 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 70%;
+  align-items: center;
+  gap: 30px;
+}
+
+.i1 > img {
+  width: 80px;
+  padding: 10px;
+}
+.i2 > img {
+  width: 80px;
+
+  padding: 10px;
+}
+.i3 > img {
+  width: 80px;
+  padding: 10px;
+}
+.i4 > img {
+  width: 80px;
+  padding: 10px;
+}
+.sec3-footer {
+  display: flex;
+  width: 100%;
+  height: 19%;
+  justify-content: center;
+  align-items: center;
+  padding-top: 40px;
+}
+
+.footer > a > img {
+  width: 70px;
+  height: 70px;
+  border-radius: 25px;
+}
+.footer {
+  display: flex;
+  gap: 30px;
+  border: 1px solid gray;
+  overflow: hidden;
+  border-radius: 36px;
+  width: 80%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  padding: 17.8px;
+}
+.footer:hover {
+  transform: scale(1.1);
+}
+.img1:hover {
+  transform: scale(1.3);
+  filter: brightness(1.2);
+}
+.img2:hover {
+  transform: scale(1.3);
+  filter: brightness(1.2);
+}
+.img3:hover {
+  transform: scale(1.3);
+  filter: brightness(1.2);
+}
+.i1 img:hover {
+  transform: scale(1.3);
+  filter: brightness(1.2);
+}
+.i2 img:hover {
+  transform: scale(1.3);
+  filter: brightness(1.2);
+}
+.i3 img:hover {
+  transform: scale(1.3);
+  filter: brightness(1.2);
+}
+.i4 img:hover {
+  transform: scale(1.3);
+  filter: brightness(1.2);
+}

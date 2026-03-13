@@ -1,0 +1,42 @@
+#board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 400px;
+  margin: 0 auto;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+}
+
+.cell {
+  color: rgb(0, 0, 0);
+  width: 100px;
+  height: 100px;
+  border: 2px solid rgb(116, 111, 111);
+  text-align: center;
+  line-height: 100px;
+  font-size: 50px;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background-color: #eee;
+  transform: scale(1.1);
+}
+
+#message {
+  text-align: center;
+  margin-top: 20px;
+}
+body {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+.h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bolder;
+}
